@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <lable for="fname"> Full Name :</lable>
+        <input type="text" placeholder="enter your full name" name="fullname" id="fname">
+        <br><br>
+        <lable for="email"> Email address:</lable>
+        <input type="email" placeholder="enter your email" name="email" id="email">
+        <br><br>
+        <lable for="pwd"> Pwd:</lable>
+            <input type="password" placeholder="enter your password" name="passpword" id="pwd">
+            <br><br>
+            <lable for="count">count</lable>
+            <input type="number" name:="count" id="count" max="14" min="0" placeholder="0">
+            <lable for="dob">Date of Birth</lable>
+            <input type="date" name="dob" id="dob">
+            <br>
+            <lable>choice:</lable>
+            <input type="checkbox" name="choice1" id="choice1" value="choice1">
+            <lable for="choice1">choice 1</lable>
+            <input type="checkbox" name="choice2" id="choice2">
+            <lable for="choice2">choice 2</lable>
+            <input type="checkbox" name="choice3" id="choice3">
+            <lable for="choice3">choice 3</lable>
+            <br><br>
+            <lable> Gender :</lable>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <input type="submit" value="submit data">
+            <input type="reset" value="reset data">
+            <br>
+            <lable for="msg"> message</lable>
+            <textarea name="message" id="msg" rows="4" cols="100" placeholder="...your message"></textarea>
+            <br><br>
+            <label>checkbox</label>
+            <input type="checkbox" name="choice1" id="choice1">
+            <label for="choice1"> Choice 1</label>
+            <input type="checkbox" name="choice2" id="choice2">
+            <label for="choice1"> Choice 2</label>
+            <input type="checkbox" name="choice3" id="choice3">
+            <label for="choice1"> Choice 3</label>
+            <br><br>
+            <label for="proimage">profile image</label>
+            <input type="file" name="proimage" id="proimage">
+            <br>
+            <label for="color">color</label>
+            <input type="color" name="color" id="color">
+            <br>
+            <label for="range">Range</label>
+            <input type="range" name="range" id="range" max="100" min="10">
+            <lable for="city">city</lable>
+            <select name="city" id="city">
+                <option value="kolkata">kolkata</option>
+                <option value="siliguri">siliguri</option>
+                <option value="Durgapur">Durgapur</option>
+            </select>
+
+    </form>
+    <br><br><br>
+    <form>
+        <label for="name">Last Name :</label>
+        <input type="text" placeholder="enter firstname" name="firstname" id="name">
+        <br>
+        <label for="name">Last Name :</label>
+        <input type="text" placeholder="enter lastname" name="lastname" id="name">
+        <br>
+        <label for="mail">Email :</label>
+        <input type="email" placeholder=enteremailaddress name="email" id="mail">
+        <br>
+        <label for="password">Password</label>
+        <input type="password" name="psw" id="password">
+        <br>
+        <label>Gender:</label>
+        <br>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <br>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+        <br>
+        <input type="radio" name="gender" id="other" value="other">
+        <label for="other">Other</label>
+        <br>
+        <label for="age">Age :</label>
+        <input type="nunmber" name="age" id="age">
+        <br>
+        <label>Preferences:</label>
+        <br>
+        <label for="preferences">Acrylic Paintings</label>
+        <input type="checkbox" name="preferences" id="preferences">
+        <br>
+        <label for="oilpaintings">Oil Painting</label>
+        <input type="checkbox" name="oilpainting" id="oilpaintings">
+        <br>
+        <label for="watercolorpainting">Water Color Painting</label>
+        <input type="checkbox" name="watercolorpainting" id="watercolorpainting">
+        <br>
+        <label for="occupation">Select Occupation</label>
+        <select name="occupation" id="occupation">
+            <option value="student">student</option>
+            <option value="teacher">Teacher</option>
+            <br>
+        </select>
+        <br>
+        <Label for="bio">Bio</Label>
+        <textarea name="bio" id="bio" name="bio" placeholder="share few lines about yourself..." rows="5"
+            cols="100"></textarea>
+        <br>
+        <input type="reset" value="reset">
+        <input type="submit" value="submit">
+    </form>
+    <br><br><br>
+    <form>
+        <label for="name">Enter your name:</label>
+        <input type="text" name="name" id="name">
+        <br>
+        <label for="department">Enter Your department :</label>
+        <input type="text" id="department" name="department">
+        <br>
+        <label for="about">Tell us a little about yourself :</label>
+        <textarea name="yourself" id="about" rows="6" cols="100"></textarea>
+        <br>
+        <label>Do you exercise at home?</label>
+        <input type="radio" name="yes" id="home" value="yes">
+        <label for="home">Yes</label>
+        <input type="radio" name="no" id="home" value="no">
+        <label for="home">No</label>
+        <br>
+        <label>How do you like to read aout your favourite topics?</label>
+        <input type="checkbox" name="books" id="books">
+        <label for="books">Books</label>
+        <input type="checkbox" name="onlineresources" id="onlineresources">
+        <label for="onlineresources">online resources</label>
+        <input type="checkbox" name="phoneapps" id="pnoneapps">
+        <label for="phoneapps">Phone apps</label>
+        <input type="checkbox" name="magazines" id="magazines">
+        <label for="magazines">Magazines</label>
+        <br>
+        <label for="game">what game of movie do you like?</label>
+        <select name="comedy" id="comedy">
+            <option value="comedy">comedy</option>
+            <option value="cartoon">cartoon</option>
+        </select>
+        <br>
+        <input type="submit" value="submitform">
+    </form>
+    <br><br>
+    <form>
+        <label for="fullname">Full name*:</label>
+        <input type="text" id="fullname"  name="name" plaeholder="firstnamelastname">
+        <br>
+        <label for="email">Email address*:</label>
+        <input type="text" id="email" plaeholder="enteremailaddress">
+        <br>
+        <lable for="city">Select your package*</lable>
+        <select name="city" id="city">
+            <option value="goa">Goa</option>
+            <option value="tamilnadu">Tamilnadu</option>
+            <option value="kerala">Kerala</option>
+            <br>
+            <label for="date">Arrival date</label>
+            <input type="nunmer" id="date">
+            <br>
+            <label for="persons">Nunmber of Persons*</label>
+            <input type="number" placeholder="unknowntype">
+            <br>
+
+            <label>What would you want to avail?*</label>
+            <br>
+            <input type="checkbox" name="boarding" id="boarding">
+            <label for="boarding">Boarding</label>
+            <input type="checkbox" name="fooding" id="fooding">
+            <label for="fooding">fooding</label>
+            <input type="checkbox" name="signtseeing" id="seeing">
+            <label for="seeing">Signt seeing</label>
+            <label for="code">Discount coupon  :</label>
+            <input type="text" id="code" placeholder="type">
+            <br>
+            <label for="termsandconditions">terms and conditions</label>
+            <input type="radio" name="iagree" id="termsandconditions" value="agree">
+            <label for="agree">i agree</label>
+            <input type="radio" name="disagree" id="disagree" value="disagree">
+            <label for="home">i disagree</label>
+            <br>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="gender" value="male">
+            <label for="male">Male</label>
+            
+            <input type="radio" id="gender" name="gender" value="female">
+            <label for="female">Female</label>
+            <br>
+            <input type="submit" value="completereservaiton">
+
+
+    </form>
+    <br><br>
+    <div> 
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7370.259174506243!2d88.32690609161308!3d22.536817918068426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02775d1df2a877%3A0x62c5a498eb2661!2sAlipur%20Zoological%20Garden%2C%20Alipore%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1774345417688!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/7n_AAgTjjn8?si=PVrCHlQRzSklrZ1v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+</body>
+
+</html>
